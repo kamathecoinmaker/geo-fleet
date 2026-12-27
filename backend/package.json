@@ -1,0 +1,7 @@
+{
+  "name": "geo-fleet",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.18.2", "msgpack-lite": "^0.1.26", "socket.io": "^4.7.2" }
+}
